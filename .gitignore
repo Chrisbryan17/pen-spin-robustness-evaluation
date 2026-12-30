@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+reference/
+reproduced/
+*.mp4
+*.npz
+*.mjb
+*.zip

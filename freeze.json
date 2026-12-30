@@ -1,0 +1,71 @@
+{
+  "one_look_dev": {
+    "baseline": [
+      23,
+      32
+    ],
+    "clip": [
+      0,
+      32
+    ],
+    "ramp_2": [
+      24,
+      32
+    ],
+    "ramp_4": [
+      27,
+      32
+    ],
+    "ramp_6": [
+      27,
+      32
+    ]
+  },
+  "feedback_dev": {
+    "feedback_0.03": [
+      38,
+      48
+    ],
+    "feedback_0.08": [
+      37,
+      48
+    ],
+    "feedback_0.15": [
+      39,
+      48
+    ]
+  },
+  "one_look_winner": "ramp_4",
+  "smooth_comparator": "ramp_4",
+  "feedback_candidate": "feedback_0.15",
+  "phase_reference": {
+    "direction": -1,
+    "offset": 0.16564391884639185,
+    "coherence": 0.9708161907106915,
+    "samples": 15600,
+    "dev_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      11,
+      13,
+      14,
+      15
+    ]
+  },
+  "sha256": {
+    "run.py": "ee23464c63eb50a9f29a61fd11dbfb7ebb38bc671d31e72d22a51d1023af8cb2",
+    "protocol.json": "0bad73378574587b79f25cf108a249a70e8907648f4d692ce165676c235d0079",
+    "reference_phase.json": "93953edc348e1dd4f512bb8c410e6bb50e680a6549f13d8f375af4acf8a7fbee",
+    "dev_one_look.jsonl": "450b09cc1648c6bc7e6315be2f3c40c29dbe73948a6f91d06ce1804c236d0b1f",
+    "dev_feedback.jsonl": "1699d17978130d292b1c79f32bd61ac474a0b489bdc170a2a896a2582521eb33",
+    "dev_tap_controls.jsonl": "a76779efd077be793f36cfea6de9778d9ec175fb80520d6ee697cb7d0e964508",
+    "reference/scene.npz": "04d32013c179d2f3272e0d4bb07e473465a25f9193ab30be94ae449903fd22cc",
+    "reference/365b.py": "03f54aafa3c4c2de609832a572a0e46242929403bbbad74af00d6ce09f8cab3b"
+  }
+}

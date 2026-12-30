@@ -1,0 +1,1 @@
+{"goal":"Characterize actuator saturation sensitivity beyond the discovered 1 N*m per-actuator stress; no candidate changes or tuning","seeds":[920000,920031],"conditions":["limited_0.75","limited_1.25"],"modes":["baseline","ramp_4","feedback_0.15"],"scope":"Exploratory new severity sweep, not real hardware rating. All actuators bounded equally."}

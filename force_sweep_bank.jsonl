@@ -1,0 +1,192 @@
+{"mode": "baseline", "seed": 920000, "cond": "limited_0.75", "passed": false, "turns": 0.2333215150760535, "failure": "floor", "tick": 86, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920000, "cond": "limited_1.25", "passed": true, "turns": 30.80128764874022, "failure": null, "tick": 3000, "min_margin": 0.08399932961236968, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920001, "cond": "limited_0.75", "passed": false, "turns": 0.000612552990703586, "failure": "floor", "tick": 71, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920001, "cond": "limited_1.25", "passed": false, "turns": 0.009379422767394407, "failure": "floor", "tick": 31, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920002, "cond": "limited_0.75", "passed": false, "turns": 0.20636478499818334, "failure": "floor", "tick": 57, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920002, "cond": "limited_1.25", "passed": true, "turns": 30.78629529962005, "failure": null, "tick": 3000, "min_margin": 0.08195254963403326, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920003, "cond": "limited_0.75", "passed": false, "turns": 0.12218964477815115, "failure": "floor", "tick": 98, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920003, "cond": "limited_1.25", "passed": true, "turns": 30.74818292672995, "failure": null, "tick": 3000, "min_margin": 0.08060958546221698, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920004, "cond": "limited_0.75", "passed": false, "turns": 0.1311588162648106, "failure": "floor", "tick": 55, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920004, "cond": "limited_1.25", "passed": true, "turns": 30.784424076015284, "failure": null, "tick": 3000, "min_margin": 0.07768184692791497, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920005, "cond": "limited_0.75", "passed": false, "turns": 0.32027728636717484, "failure": "score", "tick": 3000, "min_margin": 0.031115868822756486, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920005, "cond": "limited_1.25", "passed": true, "turns": 30.792714795400858, "failure": null, "tick": 3000, "min_margin": 0.08104685873583094, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920006, "cond": "limited_0.75", "passed": false, "turns": 0.32700829559780137, "failure": "floor", "tick": 107, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920006, "cond": "limited_1.25", "passed": true, "turns": 30.774920034824355, "failure": null, "tick": 3000, "min_margin": 0.07768153414043494, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920007, "cond": "limited_0.75", "passed": false, "turns": 0.04653831639552529, "failure": "floor", "tick": 35, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920007, "cond": "limited_1.25", "passed": true, "turns": 30.744047893103446, "failure": null, "tick": 3000, "min_margin": 0.08308537464272948, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920008, "cond": "limited_0.75", "passed": false, "turns": 0.3615492323058987, "failure": "floor", "tick": 68, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920008, "cond": "limited_1.25", "passed": false, "turns": 0.3581564642205595, "failure": "floor", "tick": 75, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920009, "cond": "limited_0.75", "passed": false, "turns": 0.5885111280354945, "failure": "floor", "tick": 186, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920009, "cond": "limited_1.25", "passed": true, "turns": 30.83817766313646, "failure": null, "tick": 3000, "min_margin": 0.08380207784426606, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920010, "cond": "limited_0.75", "passed": false, "turns": 0.19303725420155687, "failure": "floor", "tick": 66, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920010, "cond": "limited_1.25", "passed": true, "turns": 30.78039602165953, "failure": null, "tick": 3000, "min_margin": 0.08240023416592065, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920011, "cond": "limited_0.75", "passed": false, "turns": 0.10942588967535515, "failure": "floor", "tick": 132, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920011, "cond": "limited_1.25", "passed": true, "turns": 30.768809976322185, "failure": null, "tick": 3000, "min_margin": 0.08112156648061315, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920012, "cond": "limited_0.75", "passed": false, "turns": 0.276220991377107, "failure": "floor", "tick": 67, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920012, "cond": "limited_1.25", "passed": true, "turns": 30.77202045492579, "failure": null, "tick": 3000, "min_margin": 0.08316555022725215, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920013, "cond": "limited_0.75", "passed": false, "turns": 0.20991169895790987, "failure": "floor", "tick": 104, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920013, "cond": "limited_1.25", "passed": true, "turns": 30.778648418457045, "failure": null, "tick": 3000, "min_margin": 0.08401072244684657, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920014, "cond": "limited_0.75", "passed": false, "turns": 0.13756886887489514, "failure": "floor", "tick": 130, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920014, "cond": "limited_1.25", "passed": true, "turns": 30.795303329989498, "failure": null, "tick": 3000, "min_margin": 0.08449802122258243, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920015, "cond": "limited_0.75", "passed": false, "turns": 0.465041775027461, "failure": "floor", "tick": 86, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920015, "cond": "limited_1.25", "passed": true, "turns": 30.756339419124565, "failure": null, "tick": 3000, "min_margin": 0.08527600598381917, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920016, "cond": "limited_0.75", "passed": false, "turns": 0.3091822005105594, "failure": "floor", "tick": 65, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920016, "cond": "limited_1.25", "passed": true, "turns": 30.766238741924255, "failure": null, "tick": 3000, "min_margin": 0.08399074228208205, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920017, "cond": "limited_0.75", "passed": false, "turns": 0.0051712075748927, "failure": "floor", "tick": 101, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920017, "cond": "limited_1.25", "passed": true, "turns": 30.770825562628715, "failure": null, "tick": 3000, "min_margin": 0.08151293238096319, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920018, "cond": "limited_0.75", "passed": false, "turns": 0.01186011020342888, "failure": "floor", "tick": 52, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920018, "cond": "limited_1.25", "passed": true, "turns": 30.826708556237502, "failure": null, "tick": 3000, "min_margin": 0.08422041685198073, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920019, "cond": "limited_0.75", "passed": false, "turns": 0.28285734222884684, "failure": "floor", "tick": 146, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920019, "cond": "limited_1.25", "passed": true, "turns": 30.784975878619317, "failure": null, "tick": 3000, "min_margin": 0.081064948476999, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920020, "cond": "limited_0.75", "passed": false, "turns": 0.26799253996159556, "failure": "floor", "tick": 100, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920020, "cond": "limited_1.25", "passed": true, "turns": 30.782305967546133, "failure": null, "tick": 3000, "min_margin": 0.08152217178881507, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920021, "cond": "limited_0.75", "passed": false, "turns": 0.12727869308052903, "failure": "floor", "tick": 39, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920021, "cond": "limited_1.25", "passed": true, "turns": 30.768344117253402, "failure": null, "tick": 3000, "min_margin": 0.0840750500541019, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920022, "cond": "limited_0.75", "passed": false, "turns": 0.4241078643817401, "failure": "floor", "tick": 116, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920022, "cond": "limited_1.25", "passed": true, "turns": 30.778247495884017, "failure": null, "tick": 3000, "min_margin": 0.08411275270208889, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920023, "cond": "limited_0.75", "passed": false, "turns": 0.39945787505621955, "failure": "floor", "tick": 120, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920023, "cond": "limited_1.25", "passed": true, "turns": 30.808664699751418, "failure": null, "tick": 3000, "min_margin": 0.08005397356580392, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920024, "cond": "limited_0.75", "passed": false, "turns": 0.06685480804551956, "failure": "floor", "tick": 91, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920024, "cond": "limited_1.25", "passed": true, "turns": 30.808347323137177, "failure": null, "tick": 3000, "min_margin": 0.08289822525980597, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920025, "cond": "limited_0.75", "passed": false, "turns": 0.2566446818546532, "failure": "floor", "tick": 108, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920025, "cond": "limited_1.25", "passed": false, "turns": 0.09150525868435233, "failure": "floor", "tick": 40, "max_jump": 1.1620000000000001, "trace": []}
+{"mode": "baseline", "seed": 920026, "cond": "limited_0.75", "passed": false, "turns": 0.19030433441678452, "failure": "floor", "tick": 66, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920026, "cond": "limited_1.25", "passed": true, "turns": 30.715753631710143, "failure": null, "tick": 3000, "min_margin": 0.08453151874962045, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920027, "cond": "limited_0.75", "passed": false, "turns": 0.2874271467976542, "failure": "floor", "tick": 105, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920027, "cond": "limited_1.25", "passed": true, "turns": 30.753702929267284, "failure": null, "tick": 3000, "min_margin": 0.08309819892424077, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920028, "cond": "limited_0.75", "passed": false, "turns": 0.07884366545304254, "failure": "floor", "tick": 112, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920028, "cond": "limited_1.25", "passed": true, "turns": 30.720821725487564, "failure": null, "tick": 3000, "min_margin": 0.08045680490785895, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920029, "cond": "limited_0.75", "passed": false, "turns": 0.23127748887453206, "failure": "floor", "tick": 147, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920029, "cond": "limited_1.25", "passed": true, "turns": 30.765126753176745, "failure": null, "tick": 3000, "min_margin": 0.08139157298386807, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920030, "cond": "limited_0.75", "passed": false, "turns": 0.058561640257284456, "failure": "floor", "tick": 47, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920030, "cond": "limited_1.25", "passed": true, "turns": 30.79857366919463, "failure": null, "tick": 3000, "min_margin": 0.08495451154574125, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920031, "cond": "limited_0.75", "passed": false, "turns": 0.5656038581623364, "failure": "floor", "tick": 94, "max_jump": 1.288, "trace": []}
+{"mode": "baseline", "seed": 920031, "cond": "limited_1.25", "passed": true, "turns": 30.79801873790524, "failure": null, "tick": 3000, "min_margin": 0.08283031448841935, "max_jump": 1.288, "trace": []}
+{"mode": "ramp_4", "seed": 920000, "cond": "limited_0.75", "passed": false, "turns": 1.3527055238041505, "failure": "floor", "tick": 171, "max_jump": 0.4650057120746626, "trace": []}
+{"mode": "ramp_4", "seed": 920000, "cond": "limited_1.25", "passed": true, "turns": 30.8171283080237, "failure": null, "tick": 3000, "min_margin": 0.08487116479133314, "max_jump": 0.4650057120746626, "trace": []}
+{"mode": "ramp_4", "seed": 920001, "cond": "limited_0.75", "passed": false, "turns": 3.9194381784432086, "failure": "floor", "tick": 434, "max_jump": 0.4629731541228377, "trace": []}
+{"mode": "ramp_4", "seed": 920001, "cond": "limited_1.25", "passed": true, "turns": 30.864190393642556, "failure": null, "tick": 3000, "min_margin": 0.08544502069913212, "max_jump": 0.46297315412284346, "trace": []}
+{"mode": "ramp_4", "seed": 920002, "cond": "limited_0.75", "passed": false, "turns": 3.1342292388254256, "failure": "floor", "tick": 346, "max_jump": 0.457355599345058, "trace": []}
+{"mode": "ramp_4", "seed": 920002, "cond": "limited_1.25", "passed": true, "turns": 30.852525485802865, "failure": null, "tick": 3000, "min_margin": 0.08193314157840535, "max_jump": 0.45735559934507697, "trace": []}
+{"mode": "ramp_4", "seed": 920003, "cond": "limited_0.75", "passed": false, "turns": 0.07654995711664613, "failure": "floor", "tick": 80, "max_jump": 0.4548678266423558, "trace": []}
+{"mode": "ramp_4", "seed": 920003, "cond": "limited_1.25", "passed": true, "turns": 30.815104966639744, "failure": null, "tick": 3000, "min_margin": 0.08006656877943166, "max_jump": 0.4548678266423771, "trace": []}
+{"mode": "ramp_4", "seed": 920004, "cond": "limited_0.75", "passed": false, "turns": 0.3163870281647306, "failure": "floor", "tick": 68, "max_jump": 0.4697511968145995, "trace": []}
+{"mode": "ramp_4", "seed": 920004, "cond": "limited_1.25", "passed": true, "turns": 30.869850191437965, "failure": null, "tick": 3000, "min_margin": 0.08480552161337765, "max_jump": 0.4697511968146079, "trace": []}
+{"mode": "ramp_4", "seed": 920005, "cond": "limited_0.75", "passed": false, "turns": 4.300482518922346, "failure": "floor", "tick": 463, "max_jump": 0.4707861647208565, "trace": []}
+{"mode": "ramp_4", "seed": 920005, "cond": "limited_1.25", "passed": true, "turns": 30.868362335437638, "failure": null, "tick": 3000, "min_margin": 0.08179559584510583, "max_jump": 0.47078616472085844, "trace": []}
+{"mode": "ramp_4", "seed": 920006, "cond": "limited_0.75", "passed": false, "turns": 0.024576545327198725, "failure": "floor", "tick": 39, "max_jump": 0.4711250237287214, "trace": []}
+{"mode": "ramp_4", "seed": 920006, "cond": "limited_1.25", "passed": true, "turns": 30.814772839701792, "failure": null, "tick": 3000, "min_margin": 0.0824729719244553, "max_jump": 0.4711250237287224, "trace": []}
+{"mode": "ramp_4", "seed": 920007, "cond": "limited_0.75", "passed": false, "turns": 0.07197716749098548, "failure": "floor", "tick": 34, "max_jump": 0.47040478303043554, "trace": []}
+{"mode": "ramp_4", "seed": 920007, "cond": "limited_1.25", "passed": true, "turns": 30.8155754886803, "failure": null, "tick": 3000, "min_margin": 0.07880313697288167, "max_jump": 0.4704047830304381, "trace": []}
+{"mode": "ramp_4", "seed": 920008, "cond": "limited_0.75", "passed": false, "turns": 0.3827262101372759, "failure": "floor", "tick": 68, "max_jump": 0.46758722705598776, "trace": []}
+{"mode": "ramp_4", "seed": 920008, "cond": "limited_1.25", "passed": true, "turns": 30.84038230178605, "failure": null, "tick": 3000, "min_margin": 0.0822489660937363, "max_jump": 0.4675872270559921, "trace": []}
+{"mode": "ramp_4", "seed": 920009, "cond": "limited_0.75", "passed": false, "turns": 1.2200234088033752, "failure": "floor", "tick": 154, "max_jump": 0.46538142184393605, "trace": []}
+{"mode": "ramp_4", "seed": 920009, "cond": "limited_1.25", "passed": true, "turns": 30.879960531416206, "failure": null, "tick": 3000, "min_margin": 0.08823883613692604, "max_jump": 0.4653814218439428, "trace": []}
+{"mode": "ramp_4", "seed": 920010, "cond": "limited_0.75", "passed": false, "turns": 5.181549681901094, "failure": "floor", "tick": 548, "max_jump": 0.4467692808024669, "trace": []}
+{"mode": "ramp_4", "seed": 920010, "cond": "limited_1.25", "passed": true, "turns": 30.85281426759949, "failure": null, "tick": 3000, "min_margin": 0.07538033344818477, "max_jump": 0.44676928080247985, "trace": []}
+{"mode": "ramp_4", "seed": 920011, "cond": "limited_0.75", "passed": false, "turns": 1.271998016328098, "failure": "floor", "tick": 407, "max_jump": 0.47037407248008684, "trace": []}
+{"mode": "ramp_4", "seed": 920011, "cond": "limited_1.25", "passed": true, "turns": 30.853928597651425, "failure": null, "tick": 3000, "min_margin": 0.0815531646025244, "max_jump": 0.47037407248009183, "trace": []}
+{"mode": "ramp_4", "seed": 920012, "cond": "limited_0.75", "passed": false, "turns": 0.8515132843270877, "failure": "floor", "tick": 128, "max_jump": 0.4676251087731989, "trace": []}
+{"mode": "ramp_4", "seed": 920012, "cond": "limited_1.25", "passed": true, "turns": 30.83033211901176, "failure": null, "tick": 3000, "min_margin": 0.08170780120193574, "max_jump": 0.4676251087731989, "trace": []}
+{"mode": "ramp_4", "seed": 920013, "cond": "limited_0.75", "passed": false, "turns": 7.05031928503721, "failure": "floor", "tick": 736, "max_jump": 0.4687768050308885, "trace": []}
+{"mode": "ramp_4", "seed": 920013, "cond": "limited_1.25", "passed": true, "turns": 30.835903860233188, "failure": null, "tick": 3000, "min_margin": 0.08030361597821661, "max_jump": 0.4687768050308911, "trace": []}
+{"mode": "ramp_4", "seed": 920014, "cond": "limited_0.75", "passed": false, "turns": 0.25106726817816016, "failure": "floor", "tick": 105, "max_jump": 0.46230274336308635, "trace": []}
+{"mode": "ramp_4", "seed": 920014, "cond": "limited_1.25", "passed": true, "turns": 30.845499070518734, "failure": null, "tick": 3000, "min_margin": 0.06777297720212595, "max_jump": 0.4623027433630951, "trace": []}
+{"mode": "ramp_4", "seed": 920015, "cond": "limited_0.75", "passed": false, "turns": 5.174465956738695, "failure": "floor", "tick": 524, "max_jump": 0.4628925923017667, "trace": []}
+{"mode": "ramp_4", "seed": 920015, "cond": "limited_1.25", "passed": true, "turns": 30.839187509914865, "failure": null, "tick": 3000, "min_margin": 0.0829678112002715, "max_jump": 0.4628925923017697, "trace": []}
+{"mode": "ramp_4", "seed": 920016, "cond": "limited_0.75", "passed": false, "turns": 3.2490650667942216, "failure": "floor", "tick": 362, "max_jump": 0.4651602960977639, "trace": []}
+{"mode": "ramp_4", "seed": 920016, "cond": "limited_1.25", "passed": true, "turns": 30.832413025161024, "failure": null, "tick": 3000, "min_margin": 0.08386298662836918, "max_jump": 0.46516029609776743, "trace": []}
+{"mode": "ramp_4", "seed": 920017, "cond": "limited_0.75", "passed": false, "turns": 4.166886976015572, "failure": "floor", "tick": 455, "max_jump": 0.454456794611252, "trace": []}
+{"mode": "ramp_4", "seed": 920017, "cond": "limited_1.25", "passed": true, "turns": 30.843002043846393, "failure": null, "tick": 3000, "min_margin": 0.08311144581340697, "max_jump": 0.4544567946112571, "trace": []}
+{"mode": "ramp_4", "seed": 920018, "cond": "limited_0.75", "passed": false, "turns": 5.102534859020975, "failure": "floor", "tick": 532, "max_jump": 0.4681568804300999, "trace": []}
+{"mode": "ramp_4", "seed": 920018, "cond": "limited_1.25", "passed": true, "turns": 30.878966400159666, "failure": null, "tick": 3000, "min_margin": 0.08502837811805977, "max_jump": 0.4681568804301054, "trace": []}
+{"mode": "ramp_4", "seed": 920019, "cond": "limited_0.75", "passed": false, "turns": 1.222631996944468, "failure": "floor", "tick": 176, "max_jump": 0.4684877073782254, "trace": []}
+{"mode": "ramp_4", "seed": 920019, "cond": "limited_1.25", "passed": true, "turns": 30.84215530484812, "failure": null, "tick": 3000, "min_margin": 0.08962858838939987, "max_jump": 0.4684877073782254, "trace": []}
+{"mode": "ramp_4", "seed": 920020, "cond": "limited_0.75", "passed": false, "turns": 9.837440890583046, "failure": "floor", "tick": 1006, "max_jump": 0.46514185567919264, "trace": []}
+{"mode": "ramp_4", "seed": 920020, "cond": "limited_1.25", "passed": true, "turns": 30.84999313293588, "failure": null, "tick": 3000, "min_margin": 0.07274951488774348, "max_jump": 0.46514185567919264, "trace": []}
+{"mode": "ramp_4", "seed": 920021, "cond": "limited_0.75", "passed": false, "turns": 3.8950734936349076, "failure": "floor", "tick": 398, "max_jump": 0.4729223639795906, "trace": []}
+{"mode": "ramp_4", "seed": 920021, "cond": "limited_1.25", "passed": false, "turns": 0.03835025811339992, "failure": "floor", "tick": 294, "max_jump": 0.4729223639795906, "trace": []}
+{"mode": "ramp_4", "seed": 920022, "cond": "limited_0.75", "passed": false, "turns": 0.6297142328789948, "failure": "floor", "tick": 90, "max_jump": 0.4479812505198675, "trace": []}
+{"mode": "ramp_4", "seed": 920022, "cond": "limited_1.25", "passed": true, "turns": 30.843499416838892, "failure": null, "tick": 3000, "min_margin": 0.08329005197004738, "max_jump": 0.4479812505198737, "trace": []}
+{"mode": "ramp_4", "seed": 920023, "cond": "limited_0.75", "passed": false, "turns": 0.47387173669370863, "failure": "floor", "tick": 82, "max_jump": 0.4727361947630213, "trace": []}
+{"mode": "ramp_4", "seed": 920023, "cond": "limited_1.25", "passed": true, "turns": 30.885639806229037, "failure": null, "tick": 3000, "min_margin": 0.08641138195993808, "max_jump": 0.4727361947630214, "trace": []}
+{"mode": "ramp_4", "seed": 920024, "cond": "limited_0.75", "passed": false, "turns": 6.534644394058355, "failure": "floor", "tick": 675, "max_jump": 0.4565891476877101, "trace": []}
+{"mode": "ramp_4", "seed": 920024, "cond": "limited_1.25", "passed": true, "turns": 30.838887077676446, "failure": null, "tick": 3000, "min_margin": 0.08489552573886058, "max_jump": 0.4565891476877101, "trace": []}
+{"mode": "ramp_4", "seed": 920025, "cond": "limited_0.75", "passed": false, "turns": 0.37447196506773717, "failure": "floor", "tick": 61, "max_jump": 0.4727689309388844, "trace": []}
+{"mode": "ramp_4", "seed": 920025, "cond": "limited_1.25", "passed": false, "turns": 0.22188876914465158, "failure": "floor", "tick": 47, "max_jump": 0.4727689309388844, "trace": []}
+{"mode": "ramp_4", "seed": 920026, "cond": "limited_0.75", "passed": false, "turns": 1.1820760421880916, "failure": "floor", "tick": 194, "max_jump": 0.4727972951592292, "trace": []}
+{"mode": "ramp_4", "seed": 920026, "cond": "limited_1.25", "passed": true, "turns": 30.800895494172707, "failure": null, "tick": 3000, "min_margin": 0.0837706800897746, "max_jump": 0.4727972951592292, "trace": []}
+{"mode": "ramp_4", "seed": 920027, "cond": "limited_0.75", "passed": false, "turns": 0.5353004700671293, "failure": "floor", "tick": 84, "max_jump": 0.4704280716671917, "trace": []}
+{"mode": "ramp_4", "seed": 920027, "cond": "limited_1.25", "passed": true, "turns": 30.828949986375317, "failure": null, "tick": 3000, "min_margin": 0.08179456328526201, "max_jump": 0.47042807166719236, "trace": []}
+{"mode": "ramp_4", "seed": 920028, "cond": "limited_0.75", "passed": false, "turns": 1.563016944639783, "failure": "floor", "tick": 454, "max_jump": 0.4675993681818701, "trace": []}
+{"mode": "ramp_4", "seed": 920028, "cond": "limited_1.25", "passed": true, "turns": 30.807868732335614, "failure": null, "tick": 3000, "min_margin": 0.08214621549714048, "max_jump": 0.4675993681818701, "trace": []}
+{"mode": "ramp_4", "seed": 920029, "cond": "limited_0.75", "passed": false, "turns": 1.8333936805442093, "failure": "floor", "tick": 216, "max_jump": 0.4699099105686752, "trace": []}
+{"mode": "ramp_4", "seed": 920029, "cond": "limited_1.25", "passed": true, "turns": 30.832981697511475, "failure": null, "tick": 3000, "min_margin": 0.0801154782447885, "max_jump": 0.4699099105686774, "trace": []}
+{"mode": "ramp_4", "seed": 920030, "cond": "limited_0.75", "passed": false, "turns": 4.490086484319813, "failure": "floor", "tick": 481, "max_jump": 0.47293023995162764, "trace": []}
+{"mode": "ramp_4", "seed": 920030, "cond": "limited_1.25", "passed": true, "turns": 30.90274453283407, "failure": null, "tick": 3000, "min_margin": 0.07866732495054149, "max_jump": 0.47293023995162803, "trace": []}
+{"mode": "ramp_4", "seed": 920031, "cond": "limited_0.75", "passed": false, "turns": 0.6230214916135471, "failure": "floor", "tick": 97, "max_jump": 0.46489710526369143, "trace": []}
+{"mode": "ramp_4", "seed": 920031, "cond": "limited_1.25", "passed": true, "turns": 30.86109219660019, "failure": null, "tick": 3000, "min_margin": 0.08339692930187884, "max_jump": 0.4648971052636949, "trace": []}
+{"mode": "feedback_0.15", "seed": 920000, "cond": "limited_0.75", "passed": false, "turns": 1.2778615371725683, "failure": "floor", "tick": 163, "max_jump": 0.8220456965973009, "trace": []}
+{"mode": "feedback_0.15", "seed": 920000, "cond": "limited_1.25", "passed": true, "turns": 30.00347470678038, "failure": null, "tick": 3000, "min_margin": 0.07728383798494108, "max_jump": 1.1308810750130607, "trace": []}
+{"mode": "feedback_0.15", "seed": 920001, "cond": "limited_0.75", "passed": false, "turns": 0.04169134781975178, "failure": "floor", "tick": 46, "max_jump": 0.8057852329826978, "trace": []}
+{"mode": "feedback_0.15", "seed": 920001, "cond": "limited_1.25", "passed": true, "turns": 29.928401212128662, "failure": null, "tick": 3000, "min_margin": 0.08167695837880837, "max_jump": 1.1420698136949574, "trace": []}
+{"mode": "feedback_0.15", "seed": 920002, "cond": "limited_0.75", "passed": false, "turns": 0.5856593620366918, "failure": "floor", "tick": 106, "max_jump": 0.7608447947604625, "trace": []}
+{"mode": "feedback_0.15", "seed": 920002, "cond": "limited_1.25", "passed": true, "turns": 29.93569483925149, "failure": null, "tick": 3000, "min_margin": 0.08161616627235677, "max_jump": 1.1461362931426688, "trace": []}
+{"mode": "feedback_0.15", "seed": 920003, "cond": "limited_0.75", "passed": false, "turns": 0.16476189971806085, "failure": "floor", "tick": 63, "max_jump": 0.7409426131388459, "trace": []}
+{"mode": "feedback_0.15", "seed": 920003, "cond": "limited_1.25", "passed": true, "turns": 30.021436486436716, "failure": null, "tick": 3000, "min_margin": 0.08107232121539218, "max_jump": 1.0881978887327866, "trace": []}
+{"mode": "feedback_0.15", "seed": 920004, "cond": "limited_0.75", "passed": false, "turns": 0.08759219450426864, "failure": "floor", "tick": 246, "max_jump": 0.902593784128036, "trace": []}
+{"mode": "feedback_0.15", "seed": 920004, "cond": "limited_1.25", "passed": true, "turns": 30.255091662883327, "failure": null, "tick": 3000, "min_margin": 0.08454145581708156, "max_jump": 1.111553997693475, "trace": []}
+{"mode": "feedback_0.15", "seed": 920005, "cond": "limited_0.75", "passed": false, "turns": 0.4046365816516117, "failure": "floor", "tick": 75, "max_jump": 0.8682893177668457, "trace": []}
+{"mode": "feedback_0.15", "seed": 920005, "cond": "limited_1.25", "passed": true, "turns": 29.93174653045323, "failure": null, "tick": 3000, "min_margin": 0.08001970100895932, "max_jump": 1.1771089743421153, "trace": []}
+{"mode": "feedback_0.15", "seed": 920006, "cond": "limited_0.75", "passed": false, "turns": 0.8266018870655146, "failure": "floor", "tick": 422, "max_jump": 0.9642650029831282, "trace": []}
+{"mode": "feedback_0.15", "seed": 920006, "cond": "limited_1.25", "passed": true, "turns": 29.89596389063227, "failure": null, "tick": 3000, "min_margin": 0.08128860358577426, "max_jump": 1.177264951387338, "trace": []}
+{"mode": "feedback_0.15", "seed": 920007, "cond": "limited_0.75", "passed": false, "turns": 0.0175018022413333, "failure": "floor", "tick": 171, "max_jump": 0.8652382642434892, "trace": []}
+{"mode": "feedback_0.15", "seed": 920007, "cond": "limited_1.25", "passed": true, "turns": 29.980811166851282, "failure": null, "tick": 3000, "min_margin": 0.0809993861722565, "max_jump": 1.153047219935428, "trace": []}
+{"mode": "feedback_0.15", "seed": 920008, "cond": "limited_0.75", "passed": false, "turns": 0.339466062682395, "failure": "floor", "tick": 68, "max_jump": 0.842697816447904, "trace": []}
+{"mode": "feedback_0.15", "seed": 920008, "cond": "limited_1.25", "passed": true, "turns": 30.035765558515948, "failure": null, "tick": 3000, "min_margin": 0.08478961987273279, "max_jump": 1.164360280899146, "trace": []}
+{"mode": "feedback_0.15", "seed": 920009, "cond": "limited_0.75", "passed": false, "turns": 0.05955830369393602, "failure": "floor", "tick": 48, "max_jump": 0.8250513747514876, "trace": []}
+{"mode": "feedback_0.15", "seed": 920009, "cond": "limited_1.25", "passed": true, "turns": 30.10420283762519, "failure": null, "tick": 3000, "min_margin": 0.08401557086557393, "max_jump": 1.1718750447298942, "trace": []}
+{"mode": "feedback_0.15", "seed": 920010, "cond": "limited_0.75", "passed": false, "turns": 1.205460077315516, "failure": "floor", "tick": 189, "max_jump": 0.7741724180894823, "trace": []}
+{"mode": "feedback_0.15", "seed": 920010, "cond": "limited_1.25", "passed": true, "turns": 30.01174199389447, "failure": null, "tick": 3000, "min_margin": 0.07715873362274601, "max_jump": 1.1685212255398554, "trace": []}
+{"mode": "feedback_0.15", "seed": 920011, "cond": "limited_0.75", "passed": false, "turns": 0.16733048554017338, "failure": "floor", "tick": 61, "max_jump": 0.8649925798406933, "trace": []}
+{"mode": "feedback_0.15", "seed": 920011, "cond": "limited_1.25", "passed": true, "turns": 29.997452234917187, "failure": null, "tick": 3000, "min_margin": 0.08182606555345964, "max_jump": 1.1772765774573932, "trace": []}
+{"mode": "feedback_0.15", "seed": 920012, "cond": "limited_0.75", "passed": false, "turns": 0.35977632164001033, "failure": "floor", "tick": 71, "max_jump": 0.8430008701855912, "trace": []}
+{"mode": "feedback_0.15", "seed": 920012, "cond": "limited_1.25", "passed": true, "turns": 30.029021707000854, "failure": null, "tick": 3000, "min_margin": 0.0680720513247978, "max_jump": 1.134218299678726, "trace": []}
+{"mode": "feedback_0.15", "seed": 920013, "cond": "limited_0.75", "passed": false, "turns": 0.10674235805541421, "failure": "floor", "tick": 129, "max_jump": 0.852214440247105, "trace": []}
+{"mode": "feedback_0.15", "seed": 920013, "cond": "limited_1.25", "passed": true, "turns": 29.943880891172928, "failure": null, "tick": 3000, "min_margin": 0.08578286854514693, "max_jump": 1.1193729663841285, "trace": []}
+{"mode": "feedback_0.15", "seed": 920014, "cond": "limited_0.75", "passed": false, "turns": 0.1570536283976423, "failure": "floor", "tick": 374, "max_jump": 1.0615451511029783, "trace": []}
+{"mode": "feedback_0.15", "seed": 920014, "cond": "limited_1.25", "passed": true, "turns": 29.947211991801353, "failure": null, "tick": 3000, "min_margin": 0.07616640269891453, "max_jump": 1.0788378507570007, "trace": []}
+{"mode": "feedback_0.15", "seed": 920015, "cond": "limited_0.75", "passed": false, "turns": 0.20436390685691813, "failure": "floor", "tick": 119, "max_jump": 0.8051407384141326, "trace": []}
+{"mode": "feedback_0.15", "seed": 920015, "cond": "limited_1.25", "passed": true, "turns": 29.983539762993203, "failure": null, "tick": 3000, "min_margin": 0.08375299412978403, "max_jump": 1.1300930195938652, "trace": []}
+{"mode": "feedback_0.15", "seed": 920016, "cond": "limited_0.75", "passed": false, "turns": 0.27928639252397097, "failure": "floor", "tick": 271, "max_jump": 1.0621218841820435, "trace": []}
+{"mode": "feedback_0.15", "seed": 920016, "cond": "limited_1.25", "passed": true, "turns": 29.90551764286915, "failure": null, "tick": 3000, "min_margin": 0.08053631075832418, "max_jump": 1.1305891044719565, "trace": []}
+{"mode": "feedback_0.15", "seed": 920017, "cond": "limited_0.75", "passed": false, "turns": 0.7762467048477689, "failure": "floor", "tick": 319, "max_jump": 1.1387751021606882, "trace": []}
+{"mode": "feedback_0.15", "seed": 920017, "cond": "limited_1.25", "passed": true, "turns": 30.027618760216026, "failure": null, "tick": 3000, "min_margin": 0.08077343636511755, "max_jump": 1.1621095745454428, "trace": []}
+{"mode": "feedback_0.15", "seed": 920018, "cond": "limited_0.75", "passed": false, "turns": 0.554812657564002, "failure": "floor", "tick": 101, "max_jump": 0.8472550434407996, "trace": []}
+{"mode": "feedback_0.15", "seed": 920018, "cond": "limited_1.25", "passed": true, "turns": 29.94421475849179, "failure": null, "tick": 3000, "min_margin": 0.08353281126376147, "max_jump": 1.132977935953119, "trace": []}
+{"mode": "feedback_0.15", "seed": 920019, "cond": "limited_0.75", "passed": false, "turns": 0.8025063149704624, "failure": "floor", "tick": 147, "max_jump": 0.8499016590258042, "trace": []}
+{"mode": "feedback_0.15", "seed": 920019, "cond": "limited_1.25", "passed": true, "turns": 30.012987455690915, "failure": null, "tick": 3000, "min_margin": 0.08169106394151796, "max_jump": 1.0958173586802986, "trace": []}
+{"mode": "feedback_0.15", "seed": 920020, "cond": "limited_0.75", "passed": false, "turns": 0.015097015588841182, "failure": "floor", "tick": 148, "max_jump": 0.8231348454335266, "trace": []}
+{"mode": "feedback_0.15", "seed": 920020, "cond": "limited_1.25", "passed": true, "turns": 29.960143784109242, "failure": null, "tick": 3000, "min_margin": 0.08203382192322611, "max_jump": 1.1221143375610712, "trace": []}
+{"mode": "feedback_0.15", "seed": 920021, "cond": "limited_0.75", "passed": false, "turns": 1.4342033358902653, "failure": "floor", "tick": 202, "max_jump": 0.8853789118367247, "trace": []}
+{"mode": "feedback_0.15", "seed": 920021, "cond": "limited_1.25", "passed": false, "turns": 0.05407955043903988, "failure": "floor", "tick": 418, "max_jump": 1.1769860627224433, "trace": []}
+{"mode": "feedback_0.15", "seed": 920022, "cond": "limited_0.75", "passed": false, "turns": 0.9537633134169412, "failure": "floor", "tick": 142, "max_jump": 0.6858500041589412, "trace": []}
+{"mode": "feedback_0.15", "seed": 920022, "cond": "limited_1.25", "passed": true, "turns": 30.054493703312147, "failure": null, "tick": 3000, "min_margin": 0.08141128905379151, "max_jump": 1.1403077139069033, "trace": []}
+{"mode": "feedback_0.15", "seed": 920023, "cond": "limited_0.75", "passed": false, "turns": 0.5451176244515283, "failure": "floor", "tick": 91, "max_jump": 0.8838895581041704, "trace": []}
+{"mode": "feedback_0.15", "seed": 920023, "cond": "limited_1.25", "passed": true, "turns": 29.963850280728664, "failure": null, "tick": 3000, "min_margin": 0.08061081942966432, "max_jump": 1.162846536572361, "trace": []}
+{"mode": "feedback_0.15", "seed": 920024, "cond": "limited_0.75", "passed": false, "turns": 3.062321716239415, "failure": "floor", "tick": 439, "max_jump": 0.9909330275141318, "trace": []}
+{"mode": "feedback_0.15", "seed": 920024, "cond": "limited_1.25", "passed": true, "turns": 30.259812726097618, "failure": null, "tick": 3000, "min_margin": 0.08297355218861648, "max_jump": 1.1754936003968464, "trace": []}
+{"mode": "feedback_0.15", "seed": 920025, "cond": "limited_0.75", "passed": false, "turns": 0.2612618670813329, "failure": "floor", "tick": 70, "max_jump": 0.884151447511075, "trace": []}
+{"mode": "feedback_0.15", "seed": 920025, "cond": "limited_1.25", "passed": false, "turns": 0.20290866286392453, "failure": "floor", "tick": 42, "max_jump": 0.7976583711241222, "trace": []}
+{"mode": "feedback_0.15", "seed": 920026, "cond": "limited_0.75", "passed": false, "turns": 0.9639384177884744, "failure": "floor", "tick": 149, "max_jump": 0.8843783612738316, "trace": []}
+{"mode": "feedback_0.15", "seed": 920026, "cond": "limited_1.25", "passed": true, "turns": 30.027291439096565, "failure": null, "tick": 3000, "min_margin": 0.08262454442813952, "max_jump": 1.1329114327948502, "trace": []}
+{"mode": "feedback_0.15", "seed": 920027, "cond": "limited_0.75", "passed": false, "turns": 0.271529044300053, "failure": "floor", "tick": 283, "max_jump": 0.8654245733375343, "trace": []}
+{"mode": "feedback_0.15", "seed": 920027, "cond": "limited_1.25", "passed": true, "turns": 29.858968691137886, "failure": null, "tick": 3000, "min_margin": 0.08286985017300813, "max_jump": 1.1551781631937312, "trace": []}
+{"mode": "feedback_0.15", "seed": 920028, "cond": "limited_0.75", "passed": false, "turns": 1.0586490780149853, "failure": "floor", "tick": 152, "max_jump": 0.8427949454549555, "trace": []}
+{"mode": "feedback_0.15", "seed": 920028, "cond": "limited_1.25", "passed": false, "turns": 0.42039653720108655, "failure": "floor", "tick": 52, "max_jump": 0.8427949454549555, "trace": []}
+{"mode": "feedback_0.15", "seed": 920029, "cond": "limited_0.75", "passed": false, "turns": 1.3394725732363635, "failure": "floor", "tick": 141, "max_jump": 0.8612792845494018, "trace": []}
+{"mode": "feedback_0.15", "seed": 920029, "cond": "limited_1.25", "passed": true, "turns": 29.88227414616885, "failure": null, "tick": 3000, "min_margin": 0.08153326544032093, "max_jump": 1.1472508082438038, "trace": []}
+{"mode": "feedback_0.15", "seed": 920030, "cond": "limited_0.75", "passed": false, "turns": 0.536741359756314, "failure": "floor", "tick": 232, "max_jump": 1.0621259105744152, "trace": []}
+{"mode": "feedback_0.15", "seed": 920030, "cond": "limited_1.25", "passed": true, "turns": 29.990938748006126, "failure": null, "tick": 3000, "min_margin": 0.08389573232277331, "max_jump": 1.1460209905813896, "trace": []}
+{"mode": "feedback_0.15", "seed": 920031, "cond": "limited_0.75", "passed": false, "turns": 0.5197548688140871, "failure": "floor", "tick": 93, "max_jump": 0.8211768421095319, "trace": []}
+{"mode": "feedback_0.15", "seed": 920031, "cond": "limited_1.25", "passed": true, "turns": 29.891993605131457, "failure": null, "tick": 3000, "min_margin": 0.08391904562526911, "max_jump": 1.1673928089280154, "trace": []}
