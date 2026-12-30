@@ -57,6 +57,20 @@ python force_sweep.py --modes baseline ramp_4 feedback_0.15 --conditions limited
 
 Every successful trial must keep the pen off the floor for 60 simulated seconds, make contact and accumulate at least 10 effective net turns, without solver warnings. CPU and contact differences can affect individual successes; archived raw results describe the actual run, not a guarantee of identical scores on every machine. All candidate selection used only development seeds 0–15. Eight-worker simulation is optional; reduce it according to available cores.
 
+## Optional paired replay rendering
+
+The [visualization script](showcase/render_pair.py) reproduces two illustrative pairs at the 1 N·m simulated cap: the lowest baseline-failure/smoothing-pass seed in each frozen bank (early confirmation seed 910002 and late disturbance seed 902100). These are deliberately selected examples, not randomly sampled evidence of the aggregate success rate. Before rendering, the script checks matching initial conditions and exact scores, verdicts, ticks and failure reasons against the frozen trial records.
+
+After preparing the pinned reference files and activating the environment above, install Pillow, FFmpeg (with libx264), the DejaVu Sans fonts, and an EGL-capable MuJoCo rendering environment (the native script uses standard Linux DejaVu font paths). From the repository root:
+
+```sh
+python -m pip install Pillow
+MUJOCO_GL=egl python showcase/render_pair.py early
+MUJOCO_GL=egl python showcase/render_pair.py late
+```
+
+The generated MP4 files are silent, simulation-only and saved under `showcase/`. Speed changes are labeled; the failed baseline freezes at floor contact, and both panels use a synchronized camera. The colors and camera are visual changes only. The [early](showcase/early-replay-receipt.json) and [late](showcase/late-replay-receipt.json) replay receipts record the exact original rendering checks; physical-robot footage is not implied. Machine-dependent contact differences can cause the strict equality assertions to fail, in which case the script deliberately refuses to render a purported exact replay.
+
 ## License and provenance
 
 Source-available for noncommercial evaluation only; not OSI-approved open source. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). Third-party materials remain under their own licenses. Independent work, not an upstream endorsement.

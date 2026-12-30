@@ -1,0 +1,28 @@
+{
+  "seed": 902100,
+  "bank": "disturbance_bank.jsonl",
+  "selection": "lowest seed with baseline failure and ramp_4 success in the selected frozen bank",
+  "force_cap_nm_per_actuator": 1,
+  "video": "PenSpin-Late-Paired-Replay.mp4",
+  "frames": 772,
+  "fps": 30,
+  "replay": [
+    {
+      "mode": "baseline",
+      "score": 22.981208660674113,
+      "pass": false,
+      "tick": 2245,
+      "failure": "floor",
+      "terminal_sim_seconds": 44.91000000000452
+    },
+    {
+      "mode": "ramp_4",
+      "score": 30.82745599254007,
+      "pass": true,
+      "tick": 3000,
+      "failure": null,
+      "terminal_sim_seconds": 60.00000000001224
+    }
+  ],
+  "visual_only": "render independent model state; recolor; same synchronized camera; baseline frozen at terminal; timestamps and acceleration labeled"
+}
